@@ -19,3 +19,4 @@ age=int(input("Enter the age:"))
 a=role in ["Student","student"]
 print(f"Eligible :{a and age <=21}")
 #Om V Shalandirgi
+svdjghsdhfig
